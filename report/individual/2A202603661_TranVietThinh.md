@@ -4,8 +4,8 @@
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
+- Họ và tên:Trần Việt Thịnh 
+- MSSV:2A202603661
 - Lớp:
 - Repo bài nộp:
 - Commit được nộp:
